@@ -44,7 +44,7 @@ $$f(x,w) = Ax^3 + Bx^2w + Cxw^2 + Dw^3 = 0,\quad\quad\quad\quad(0.1)$$
 - $1\overline{1}$ один действительный корень и один комплексно-сопряженный корень: $$f(x) = (x-x_1)(x^2+px+q) = (x-x_1)(x-(a+ib))(x-(a-ib)).$$
 
 
-
+![](https://github.com/KMBO19MCCO/Blinn/blob/master/theory/1.png)
 
 
 ### Этапы решения:
@@ -68,7 +68,9 @@ $$ \begin{bmatrix} x & w \\ \end{bmatrix} =
 \begin{bmatrix} \tilde{x} & \tilde{w} \\ \end{bmatrix}  
 T, \quad\quad\quad\quad(1.1)$$
 
-где $$ T = \begin{bmatrix} t & u \\ s & v \\ \end{bmatrix}.\quad\quad\quad\quad(1.2) $$
+где 
+
+$$ T = \begin{bmatrix} t & u \\ s & v \\ \end{bmatrix}.\quad\quad\quad\quad(1.2) $$
  
  Данное преобразование позволяет осуществить переход вектора $[x \quad w]$ из одного базиса в другой, при этом никак не меняя и не теряя корни уравнения или их кратность.
  То есть, любое кубическое уравнение, например, с тремя действительными корнями может быть преобразовано в другое кубическое уравнение с тремя действительными корнями.
@@ -81,9 +83,9 @@ T, \quad\quad\quad\quad(1.1)$$
  Полученные из уравнения $(1.1)$ выражения для $x$ и $w$ через $\tilde{x}$ и $\tilde{w}$ подставим в $(0.1)$ и получим матрицу перехода для вещественных коэффициентов $A,B,C,D$:
 
  
- $$ \begin{bmatrix} \tilde{A} \\\tilde{B} \\\tilde{С} \\ \tilde{D} \end{bmatrix} = 
+ $$ \begin{bmatrix} \tilde{A} & \tilde{B} \\ \tilde{С} & \tilde{D} \end{bmatrix} = 
  \begin{bmatrix} t^3 & 3t^2u & 3tu^2 & u^3 \\ t^2s & 2tus+t^2v & u^2s+2tuv & u^2v \\ ts^2 & us^2+2tsv & 2usv+tv^2 & uv^2 \\ s^3 & 3s^2v & 3sv^2 & v^3   \end{bmatrix} 
- \begin{bmatrix} A \\B \\С \\ D \end{bmatrix}. \quad\quad\quad\quad(1.3)$$
+ \begin{bmatrix} A \\ B \\ С \\ D \end{bmatrix}. \quad\quad\quad\quad(1.3)$$
  
  Таким образом, получим вещественные коэффициенты $\tilde{A}, \tilde{B}, \tilde{C}, \tilde{D}$, выраженные через старые коэффициенты $A, B, C, D$.
  
@@ -157,7 +159,7 @@ $$\tilde{A}\tilde{x}^3+3\tilde{C}\tilde{x}\tilde{w}^2+\tilde{D}\tilde{w}^3=0.\qu
  
  где $\delta_1, \delta_2, \delta_3$ называются коэффициентами Гессиана кубической функции $Hessian(f)$.
  
- Введем обозначение для второй матрицы в выражении $(2.1)$
+ Введем обозначение для второй матрицы в выражении (2.1)
 
 $$H = 
 \begin{bmatrix} 2(AC-B^2) & AD-BC \\ AD-BC & 2(BD-C^2) \end{bmatrix}
@@ -541,7 +543,7 @@ $$p = q= \sqrt[3]{\frac{-\overline{D}}{2}}=\sqrt[3]{\frac{-\overline{D}^3}{2\ove
 Следует заметить, что первая производная простого кубического многочлена $(5.1)$ примет вид: $$3\tilde{x}^2+3\overline{C} = 0.$$
 Отсюда получаем, что локальные экстремумы будут в точках $\tilde{x}=\pm\sqrt{-\overline{C}}$.
 
-![image.png](attachment:image.png)
+![](https://github.com/KMBO19MCCO/Blinn/blob/master/theory/2.png)
 
 Чтобы квадратный корень имел смысл, нужно убедиться в отрицательности $\overline{C}$ при условии $\Delta > 0$. Она следует из уравнения syzygy:
 $$4\overline{C}^3=-\tilde{A}^2\Delta - \overline{D}^2.$$
@@ -575,11 +577,11 @@ $$\frac{\overline{D}^2}{-4\overline{C}^3} = (\frac{\overline{D}}{\sqrt{-4\overli
 
 Равенство $(4.5)$ можно рассматривать как запись теоремы Пифагора, тогда:
 
-![image.png](attachment:image.png)
+![](https://github.com/KMBO19MCCO/Blinn/blob/master/theory/3.png)
 
 Для того, чтобы найти оставшиеся корни, Джеймс Блинн приводит иллюстрацию, на которой показывает все случаи расположения графика многочлена с тремя действительными различными корнями:
 
-![image.png](attachment:image.png)
+![](https://github.com/KMBO19MCCO/Blinn/blob/master/theory/4.png)
 
 Когда $\theta$ пробегает от 0° до 60°, график пересекает ось Ох в трех точках. Каждому графику сопоставляется единичная окружность с тремя векторами из центра координат. Углы между векторами фиксированны  и равны 120°. Сумма этих векторов обнуляется так же как и сумма корней кубического многочлена. Из графиков получаем выражения для корней:
 
@@ -629,4 +631,4 @@ $$\tilde{x}_3=2\sqrt{-\overline{C}}(-\tilde{\tilde{x}}_1-\tilde{\tilde{x}}_2).$$
 ### Блок-схема
 Таким образом, мы рассмотрели все возможные случаи решения кубического многочлена. Составим блок-схему решеия.
 
-![block_scheme.jpg](attachment:bf8896f7-2cee-4665-bd47-61edcab33d15.jpg)
+![](https://github.com/KMBO19MCCO/Blinn/blob/master/theory/block_scheme.png)
