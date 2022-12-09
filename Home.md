@@ -44,7 +44,7 @@ $$f(x,w) = Ax^3 + Bx^2w + Cxw^2 + Dw^3 = 0,\quad\quad\quad\quad(0.1)$$
 - $1\overline{1}$ один действительный корень и один комплексно-сопряженный корень: $$f(x) = (x-x_1)(x^2+px+q) = (x-x_1)(x-(a+ib))(x-(a-ib)).$$
 
 
-![image.png](attachment:image.png)
+
 
 
 ### Этапы решения:
