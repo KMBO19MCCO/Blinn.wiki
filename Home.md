@@ -631,4 +631,4 @@ $$\tilde{x}_3=2\sqrt{-\overline{C}}(-\tilde{\tilde{x}}_1-\tilde{\tilde{x}}_2).$$
 ### Блок-схема
 Таким образом, мы рассмотрели все возможные случаи решения кубического многочлена. Составим блок-схему решеия.
 
-![](https://github.com/KMBO19MCCO/Blinn/blob/master/theory/block_scheme.png)
+![](https://github.com/KMBO19MCCO/Blinn/blob/master/theory/block_scheme.jpg)
